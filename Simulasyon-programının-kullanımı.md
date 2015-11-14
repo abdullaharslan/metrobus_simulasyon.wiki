@@ -45,8 +45,23 @@ Durak bilgisi ;
 * Durağın metre cinsinden konumu
 * Durağın rengini ifade eden harf
 * Durak adından oluşmaktadır.
+
 Bu bilgiler arasında tek boşluk karakteri (space) olmalıdır. Durak renkleri (K)ırmızı, (M)avi, (Y)eşil olabilir. 
 
 Yeşil renk yoğun durakları ifade eder. Bildiğiniz gibi modelimizde yeşil duraklarda hem mavi otobüsler hem kırmızı otobüsler durmaktadır.
 
 Simulasyon içerisinde durak isimlerini ne yazıkki şimdilik gösterememekteyiz. Ancak durak isimleri log kayıtlarında yer aldığından düzgün girmek faydalı olacaktır.
+
+### Log kayıtları
+Simulasyon programı her çalışmasında gerçekleşen olayları kaydetmektedir. Bu bilgilere simülasyon dosyaları arasında yer alan logs klasörü içinden ulaşabilirsiniz.
+
+### Klavye
+Simulasyon programı içinde sanki helikopterle gezer gibi dolaşabilirsiniz.  
+Klavye kısa yolları aşağıdaki gibidir:
+
+Yukarı: Yola yaklaş  
+Aşağı: Yoldan uzaklaş  
+Sağ: Yolun sonuna doğru git  
+Sol: Yolun başına doğru git.  
+Numpad +: Basılı tuttuğunuzda kamera hızını artar  
+Numpad -: Basılı tuttuğunuzda kamera hızı azalır  
