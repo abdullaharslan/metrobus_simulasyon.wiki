@@ -36,12 +36,17 @@ Config dosyamızın bizi ilgilendiren kısmı aşağıdaki görülmektedir.
 
 ### Durakları ayarlama
 Durak bilgileri simülasyon dosyalarının arasındaki duraklar.txt dosyasında yer almaktadır. Bu dosyanın içeriğinin örneği aşağıdaki gibidir.
+
 ![](https://raw.githubusercontent.com/abdullaharslan/metrobus_simulasyon/master/other/DurakAyarlari.png)
 
 Her satırda bir durak bilgisi yer almalıdır. 
+
 Durak bilgisi ;
-•	Durağın metre cinsinden konumu
-•	Durağın rengini ifade eden harf
-•	Durak adından oluşmaktadır.
-Bu bilgiler arasında tek boşluk karakteri (space) olmalıdır. Durak renkleri (K)ırmızı, (M)avi, (Y)eşil olabilir. Yeşil renk yoğun durakları ifade eder. Bildiğiniz gibi modelimizde yeşil duraklarda hem mavi otobüsler hem kırmızı otobüsler durmaktadır.
+* Durağın metre cinsinden konumu
+* Durağın rengini ifade eden harf
+* Durak adından oluşmaktadır.
+Bu bilgiler arasında tek boşluk karakteri (space) olmalıdır. Durak renkleri (K)ırmızı, (M)avi, (Y)eşil olabilir. 
+
+Yeşil renk yoğun durakları ifade eder. Bildiğiniz gibi modelimizde yeşil duraklarda hem mavi otobüsler hem kırmızı otobüsler durmaktadır.
+
 Simulasyon içerisinde durak isimlerini ne yazıkki şimdilik gösterememekteyiz. Ancak durak isimleri log kayıtlarında yer aldığından düzgün girmek faydalı olacaktır.
