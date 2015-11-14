@@ -83,4 +83,4 @@ Yeni modele göre hareket eden otobüsler;
 Normal model ortalaması: 79,18 dk
 Yeni modele ortalaması: 68,56 dk
 
-_**%13,41 seyehat süresinde kısalma sağladı.**_
+> _**%13,41 seyehat süresinde kısalma sağladı.**_
