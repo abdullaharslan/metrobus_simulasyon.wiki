@@ -1,4 +1,4 @@
-[Proje Ana Sayfası](https://github.com/abdullaharslan/metrobus_simulasyon/wiki/Ana-sayfa)
+[Proje Ana Sayfası](https://github.com/abdullaharslan/metrobus_simulasyon/wiki)
 
 [Simulasyon Programının Kullanımı](https://github.com/abdullaharslan/metrobus_simulasyon/wiki/Simulasyon-program%C4%B1n%C4%B1n-kullan%C4%B1m%C4%B1)
 
