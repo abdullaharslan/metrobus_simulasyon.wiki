@@ -18,6 +18,7 @@ Kırmızı otobüs mavi durakta durmayacak, mavi otobüs kırmızı durakta durm
 
 Böylece beylikdüzünden hareket eden bir otobüs daha az durakta durarak daha kısa zamanda yolculuğunu tamamlayacaktır.  
 
+![Metrobus Görsel](https://raw.githubusercontent.com/abdullaharslan/metrobus_simulasyon/master/other/MetrobusGorsel.png)
 Bu fikrin açık bir dezavantajı var: Örneğin kırmızı renk olan birinci duraktan binen bir yolcu mavi renk olan 10. durakta inemeyecek.  
 Bu kısıtın olumsuz etkisi aşağıdaki önlemler ile minimize edilebilebilir: 
 Metrobüs kullanan yolcular metrobüs hattına aşağıdaki şekillerde ulaşıp yolculuklarına metrobüs ile devam ediyorlar. 
