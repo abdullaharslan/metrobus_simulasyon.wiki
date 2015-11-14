@@ -61,3 +61,6 @@ IETT den elde ettiğimiz yoğunluk bilgilerini de dikkate alarak 1200 metrede bi
 * 49250	Y	42_Uzunçayır
 * 50450	M	43_Fikirtepe
 * 51650	Y	44_Söğütlüçeşme
+
+
+Otobüslerin hareket ve yolcu alma süreleri ile ilgili olarak; bir duraktan diğer durağa 80sn de ulaşmasını amaçladık. Bunun için maximum hız=70, hızlanma ivmesi=4, yavaşlama ivmesi=5 olarak girdik.
