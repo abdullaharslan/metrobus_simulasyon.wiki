@@ -1,6 +1,7 @@
 Proje içerisinde yer alan simulasyon mevcut metrobüs seyehat modelini ve önerilen seyehat modelini karşılaştırmalı olarak göstermektedir.
 
-Programı buradan indirebilirsiniz: https://github.com/abdullaharslan/metrobus_simulasyon/raw/master/other/SimulasyonProgram%C4%B1.zip
+Simulasyon programını [buradan](https://github.com/abdullaharslan/metrobus_simulasyon/raw/master/other/SimulasyonProgram%C4%B1.zip) indirebilirsiniz.
+
 Örnek simülasyon görüntüsü aşağıda yer almaktadır.
 
 ![](https://raw.githubusercontent.com/abdullaharslan/metrobus_simulasyon/master/other/SimulasyonEkranGoruntusu.png)
@@ -13,3 +14,22 @@ Simulasyon ayarları ile durakların konumları, renkleri, kaç adet otobüs bul
 Simulasyon programı aşağıda görülen dosyalardan oluşmaktadır.
 
 ![](https://raw.githubusercontent.com/abdullaharslan/metrobus_simulasyon/master/other/dosyalar.png)
+
+Zip paketini bir klasöre açtıktan sonra MetrobusSimulasyon.exe programına tıklayarak simülasyonu başlatabilirsiniz.
+Simulasyonu çalıştırmadan önce ayarları düzenlemelisiniz. Ayarlar MetrobusSimulasyon.exe.config dosyasında yer almaktadır.
+Config dosyamızın bizi ilgilendiren kısmı aşağıdaki görülmektedir.
+![](https://raw.githubusercontent.com/abdullaharslan/metrobus_simulasyon/master/other/SimulasyonAyarlari.png)
+
+FrekansSn: Kaç saniyede bir otobüs gönderileceğini belirler. Her seferinde her iki yola da birer tane otobüs gönderilir. Üst tarafta yer alan önerilen modelin yer aldığı yola kırmızı ve mavi olacak şekilde sırayla otobüs gönderilir. 
+
+ToplamOtobusSayisi: Her bir yola gönderilecek toplam otobüs sayısını belirler.
+
+DuraktaBeklemeSuresi: Saniye cinsinden bir otobüsün durakta ne kadar bekleyeceğini ifade eder. 
+
+MaxOtobusHiziKmSaat: Km/saat cinsinden otobüslerin max ulaşacakları hız.
+
+OtobusHizlanmaIvmesi: Otobüs duraktan hareket ederken bir saniyede hızında meydana gelen artış. Örneğin otobüsümüz duraktan kalktıktan 15sn sonra hızı 70km/saat oluyorsa buraya 4.6 giriniz. (70/15=4.6)
+
+OtobusYavaslamaIvmesi: Otobüs durağa yaklaşırken bir saniyede hızında meydana gelen azalış. Örneğin 70km/saat hızında giden bir otobüs 10saniye içinde yavaşlayarak duruyorsa buraya 7 giriniz. (70/10=7)
+
+SimulasyonHizi: Buraya 1 den 20ye kadar değer girebilirsiniz. Simulasyonun ne kadar hızlı oynatılacağını ifade eder. 1 yazarsanız otobüsler gerçek hayatta olduğu gibi davranır. Bu ayara 10dan fazla değer girmek simülasyonun hatalı çalışmasına neden olabilir.
