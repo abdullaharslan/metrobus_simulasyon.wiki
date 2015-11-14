@@ -64,4 +64,6 @@ Aşağı: Yoldan uzaklaş
 Sağ: Yolun sonuna doğru git  
 Sol: Yolun başına doğru git.  
 Numpad +: Basılı tuttuğunuzda kamera hızını artar  
-Numpad -: Basılı tuttuğunuzda kamera hızı azalır  
+Numpad -: Basılı tuttuğunuzda kamera hızı azalır
+
+Simulasyon programındayken bir defa escape tuşuna basmanız ekranı kontrol etmenizi iptal eder. Başka ekrana geçmeden bir defa daha escape e basarsanız program kapanır.  
