@@ -62,5 +62,25 @@ IETT den elde ettiğimiz yoğunluk bilgilerini de dikkate alarak 1200 metrede bi
 * 50450	M	43_Fikirtepe
 * 51650	Y	44_Söğütlüçeşme
 
+Görüldüğü gibi 13 yeşil durak, 15 kırmızı durak, 16 mavi durak olacak şekilde ayarladık.  
+Otobüslerin hareket ve yolcu alma süreleri ile ilgili olarak; bir duraktan diğer durağa 80sn de ulaşmasını amaçladık. Bunun için maximum hız=70, hızlanma ivmesi=4, yavaşlama ivmesi=5, durakta bekleme süresi=30sn olarak girdik.
 
-Otobüslerin hareket ve yolcu alma süreleri ile ilgili olarak; bir duraktan diğer durağa 80sn de ulaşmasını amaçladık. Bunun için maximum hız=70, hızlanma ivmesi=4, yavaşlama ivmesi=5 olarak girdik.
+Her 25 saniyede bir olacak şekilde toplam 30 otobüs gönderildi.
+
+### Sonuç
+Her iki modele göre hareket eden otobüslerin tüm güzergahı tamamlama süreleri aşağıdaki gibi çıktı.  
+
+Normal şekilde hareket eden otobüsler;
+* 1. otobüs 78,77 dakika
+* 15. otobüs 79,54 dakika
+* 30. otobüs 79,24 dakika
+
+Yeni modele göre hareket eden otobüsler;  
+* 1. otobüs 67,32 dakika
+* 15. otobüs 68,70 dakika
+* 30. otobüs 69,67 dakika
+
+Normal model ortalaması: 79,18 dk
+Yeni modele ortalaması: 68,56 dk
+
+_**%13,41 seyehat süresinde kısalma sağladı.**_
