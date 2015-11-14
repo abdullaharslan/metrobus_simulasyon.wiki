@@ -1,5 +1,5 @@
 # Metrobüsler için daha etkili bir çalışma önerisi
-Bu proje metrobüsler için daha etkin bir çalışma önerisi ve bu önerinin faydasını analiz etmek için hazırlanmış simulasyon programını içermektedir.
+> Bu proje metrobüsler için daha etkin bir çalışma önerisi ve bu önerinin faydasını analiz etmek için hazırlanmış simulasyon programını içermektedir.
 
 PROBLEM: Metrobüs istanbul ulaşımının omurgası haline geldi. Özellikle mesai saatlerinde neredeyse kesintisiz peşpeşe otobüsler hareket ediyor. 
 Buna rağmen oluşan talep zor karşılanıyor. Metrobüs hattı daha fazla otobüs kaldırmadığı için talebi karşılamak için daha fazla otobüs eklenemiyor. 
