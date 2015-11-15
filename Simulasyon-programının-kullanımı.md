@@ -1,6 +1,6 @@
 Proje içerisinde yer alan simulasyon mevcut metrobüs seyehat modelini ve önerilen seyehat modelini karşılaştırmalı olarak göstermektedir.
 
-Simulasyon programını [buradan](https://github.com/abdullaharslan/metrobus_simulasyon/raw/master/other/SimulasyonProgram%C4%B1.zip) indirebilirsiniz. Programı çalıştırabilmek için bilgisayarınızda [XNA Framework Redistributable 4.0](https://www.microsoft.com/en-us/download/details.aspx?id=20914) yüklü olmalıdır.
+Simulasyon programını [buradan](https://github.com/abdullaharslan/metrobus_simulasyon/raw/master/other/SimulasyonProgram%C4%B1.zip) indirebilirsiniz. **Programı çalıştırabilmek için bilgisayarınızda [XNA Framework Redistributable 4.0](https://www.microsoft.com/en-us/download/details.aspx?id=20914) yüklü olmalıdır.**
 
 Örnek simülasyon görüntüsü aşağıda yer almaktadır.
 
